@@ -4,7 +4,7 @@ Here we collect public information concerning status, progress and upcoming rele
 
 # Release 2023 (will be published April 1st 2023)
 
-* Overview and description of the release process
+* [Overview and description of the release process](https://github.com/isaqb-org/curriculum-foundation/wiki/Release-Process-for-V2023)
 * [Kanban board of current issues and activities](https://github.com/isaqb-org/curriculum-foundation/projects/4), organized with Github issues
 * Curated list of changes (useful for training providers, trainers and translators)
 
