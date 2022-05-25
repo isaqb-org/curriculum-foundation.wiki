@@ -4,7 +4,18 @@
 
 ## Schedule
 
-| Nr | Activity | Description | Start | Finish |
-| -- | -------- | ----------- |:----- |:----- |
-| 1  | | | | | | |
-| 2  | | | | | | |
+| Nr | Activity | Who | Start | Finish |
+| -- | -------- | --- | :----- |:----- |
+| 1  | Collect change requests | | | | | |
+| 2  | Create exam statistics | EP, FLWG | | | | |
+| 3  | Manage change requests as Github issues | FLWG | | |
+ 
+### Abbreviations for Roles
+
+* **EP**: Examination Provider
+* **FLWG**: Foundation Level Working Group
+* **TP**: Training Provider and Trainer
+* **GmbH**: iSAQB GmbH, commercial branch of iSAQB.org
+* **TO**: Translation office
+
+
