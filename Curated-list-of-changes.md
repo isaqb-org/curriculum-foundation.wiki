@@ -1,5 +1,6 @@
 # Curated List of Changes in Foundation Level Curriculum
 
+
 ## Highlights of Changes
 
 ## Structural Changes
@@ -13,4 +14,6 @@ Both demotions (reducing priority) and promotions (increasing priority)
 
 ## Minor Changes
 e.g. wording.
+
+* LG 1-10, added Cloud and AI/ML to system types
  
